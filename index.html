@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+
+<head>
+    <title>PixelFest 2027</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="navagationbar">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#games">Games</a></li>
+            <li><a href="#schedule">Schedule</a></li>
+            
+            <li><a href="#rsvp">RSVP</a></li>
+            <li><button id="theme-button">Toggle Dark Mode</button></li>
+        </ul>
+    </div>
+    <div class="header" id="home">
+        <div class="header-item">
+            <h1>PixelFest 2027</h1>
+            <h2>Indie Game Showcase</h2>
+            <p>Come discover new games made by indie developers!</p>
+        
+<a href="#about">
+    <button>Learn More</button>
+</a>
+
+        </div>
+        <div class="header-item">
+            <h2>Join Us!</h2>
+            <p>June 12, 2027</p>
+            <p>At KayBaylee Convention Center</p>
+            <p>Dallas, Texas</p>
+        </div>
+    </div>
+    <div id="about" class="revealable">
+        <h2>About the Event</h2>
+        <p>
+         PixelFest is an event where small game developers
+            can share their games with others. Visitors can
+            try new games, meet developers, get opportunities, and learn more
+            about how games are made.
+        </p>
+    </div>
+    <div id="games" class="revealable">
+        <h2>Featured Games</h2>
+        <p>Here are some types of games you can explore!</p>
+
+        <ul>
+            <li>Adventure Games</li>
+            <li>Horror Games</li>
+            <li>Cozy Games</li>
+            <li>Puzzle Games</li>
+            <li>Demo Games</li>
+        </ul>
+    </div>
+
+
+    <div id="schedule" class="revealable">
+        <h2>Event Schedule</h2>
+        <p>10:00 AM - Doors Open!</p>
+        <p>11:00 AM - Game Showcases!</p>
+        <p>1:00 PM - Meet the Developers!</p>
+        <p>3:00 PM - Indie Game Awards!</p>
+    </div>
+
+<div id="rsvp" class="revealable">
+ <h2>RSVP for PixelFest 2027!</h2>
+
+    <div class="rsvp-container">
+        <div class="rsvp-para">
+        <p>
+            Ready to explore new indie games?
+                Sign up to attend PixelFest 2027!
+                Meet indie developers, play game demos,
+                and discover your next favorite game.
+                We can't wait to see you there!
+    </p>
+    </div>
+<div class="rsvp-participants">
+            <p>🎮 Alex from Texas has RSVP'd!</p>
+            <p>🎮 Jamie from California has RSVP'd!</p>
+            <p>🎮 Sam from New York has RSVP'd!</p>
+        </div>
+    </div>
+
+<p id="rsvp-count">🎟️ 200 gamers are attending PixelFest!</p>
+
+    <div class="form-container">
+        <h3>Sign Up Here!</h3>
+   
+<form id="rsvp-form">
+    <label for="name">Name:</label>
+    <input type="text" id="name">
+
+    <label for="email">Email:</label>
+    <input type="text" id="email">
+
+    <label for="game">Favorite Game Genre:</label>
+    <input type="text" id="game">
+
+    <button id="rsvp-button" type="submit">Submit RSVP</button>
+</form>
+
+
+</div>
+</div>
+
+
+
+<div id="success-modal" class="modal">
+    <div class="modal-container">
+        <div class="modal-item">
+            <h2>RSVP Confirmed!</h2>
+            <p id="modal-text">Welcome to PixelFest 2027!</p>
+        </div>
+
+        <div class="modal-item">
+            <img id="modal-image" src="controller.png" alt="Game Controller">
+        </div>
+    </div>
+</div>
+
+
+
+<script src="script.js"></script>
+</body>
+
