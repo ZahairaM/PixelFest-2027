@@ -26,4 +26,5 @@ There's still a lot I want to learn about web development and design, but this p
 
 ## Live Website
 
-Coming soon!
+[Check out PixelFest 2027!](https://zahairam.github.io/PixelFest-2027/)
+
